@@ -1,0 +1,9 @@
+run,model,lr,hidden,epochs,best_val_acc,best_epoch,train_time_sec,params
+1,Linear classifier,0.001,,10,0.8502,10,80.9,7850
+2,Linear classifier,0.003,,10,0.8438,4,79.0,7850
+3,Two-layer neural network,0.001,64,10,0.8842,10,82.3,50890
+4,Two-layer neural network,0.001,128,10,0.8894,9,82.5,101770
+5,Two-layer neural network,0.003,64,10,0.8812,9,82.1,50890
+6,Two-layer neural network,0.003,128,10,0.8856,6,82.4,101770
+7,Small CNN,0.001,,10,0.9092,10,258.2,20490
+8,Small CNN,0.003,,10,0.9102,10,283.2,20490

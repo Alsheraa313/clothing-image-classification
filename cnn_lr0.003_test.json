@@ -1,0 +1,45 @@
+{
+  "tag": "cnn_lr0.003",
+  "model": "cnn",
+  "params": 20490,
+  "test_acc": 0.9063,
+  "per_class_acc": {
+    "T-shirt/top": 0.831,
+    "Trouser": 0.969,
+    "Pullover": 0.816,
+    "Dress": 0.931,
+    "Coat": 0.894,
+    "Sandal": 0.979,
+    "Shirt": 0.726,
+    "Sneaker": 0.971,
+    "Bag": 0.982,
+    "Ankle boot": 0.964
+  },
+  "top_confusions": [
+    {
+      "true": "T-shirt/top",
+      "predicted": "Shirt",
+      "count": 117
+    },
+    {
+      "true": "Shirt",
+      "predicted": "T-shirt/top",
+      "count": 90
+    },
+    {
+      "true": "Shirt",
+      "predicted": "Coat",
+      "count": 90
+    },
+    {
+      "true": "Pullover",
+      "predicted": "Coat",
+      "count": 83
+    },
+    {
+      "true": "Pullover",
+      "predicted": "Shirt",
+      "count": 69
+    }
+  ]
+}

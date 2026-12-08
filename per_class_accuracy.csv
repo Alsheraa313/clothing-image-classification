@@ -1,0 +1,11 @@
+class,Linear classifier,Two-layer neural network,Small CNN
+T-shirt/top,0.822,0.791,0.831
+Trouser,0.958,0.964,0.969
+Pullover,0.694,0.814,0.816
+Dress,0.856,0.927,0.931
+Coat,0.81,0.77,0.894
+Sandal,0.919,0.946,0.979
+Shirt,0.51,0.733,0.726
+Sneaker,0.933,0.976,0.971
+Bag,0.953,0.969,0.982
+Ankle boot,0.949,0.939,0.964

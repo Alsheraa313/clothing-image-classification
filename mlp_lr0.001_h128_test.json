@@ -1,0 +1,45 @@
+{
+  "tag": "mlp_lr0.001_h128",
+  "model": "mlp",
+  "params": 101770,
+  "test_acc": 0.8829,
+  "per_class_acc": {
+    "T-shirt/top": 0.791,
+    "Trouser": 0.964,
+    "Pullover": 0.814,
+    "Dress": 0.927,
+    "Coat": 0.77,
+    "Sandal": 0.946,
+    "Shirt": 0.733,
+    "Sneaker": 0.976,
+    "Bag": 0.969,
+    "Ankle boot": 0.939
+  },
+  "top_confusions": [
+    {
+      "true": "T-shirt/top",
+      "predicted": "Shirt",
+      "count": 142
+    },
+    {
+      "true": "Coat",
+      "predicted": "Pullover",
+      "count": 86
+    },
+    {
+      "true": "Coat",
+      "predicted": "Shirt",
+      "count": 85
+    },
+    {
+      "true": "Shirt",
+      "predicted": "T-shirt/top",
+      "count": 85
+    },
+    {
+      "true": "Pullover",
+      "predicted": "Coat",
+      "count": 84
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+model,test_acc,params,train_time_sec,best_config,val_acc
+Linear classifier,0.8404,7850,80.9,lr=0.001,0.8502
+Two-layer neural network,0.8829,101770,82.5,"lr=0.001, hidden=128",0.8894
+Small CNN,0.9063,20490,283.2,lr=0.003,0.9102
